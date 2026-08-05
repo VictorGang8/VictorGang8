@@ -18,6 +18,8 @@
 
 🎓 Estudante de Engenharia de Software (UNICEPLAC)
 
+🎓Estudante Técnico em Desenvolvimento de Sistemas (SENAI)
+
 💼 Estagiário de Desenvolvimento de Aplicações no Ministério das Relações Exteriores
 
 ⚡ Apaixonado por desenvolvimento de aplicações, automações e soluções que simplificam processos.
@@ -25,6 +27,15 @@
 🌱 Atualmente aprofundando meus conhecimentos em Desenvolvimento Web, Power Platform e Engenharia de Software.
 
 ---
+## 🔥 Projetos em Destaque
+
+### 📱 Sistema de Canais Bancários
+Aplicação desenvolvida em Power Apps para gerenciamento de processos internos.
+
+**Tecnologias:** Power Apps, SharePoint, Power Automate
+
+---
+
 
 ## 🚀 Tech Stack
 
@@ -55,6 +66,8 @@
 <p align="center">
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictorGang8&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
+
+
 
 ---
 
