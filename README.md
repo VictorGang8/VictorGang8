@@ -24,6 +24,25 @@
 
 ---
 
+## 🧑‍💻 Quem sou eu, em SQL
+
+```sql
+SELECT nome, cargo, foco
+FROM devs
+WHERE nome = 'Victor Gabriel';
+```
+
+<details>
+<summary>▶️ <b>Executar query</b></summary>
+
+| nome | cargo | foco |
+|---|---|---|
+| Victor Gabriel | Estagiário de Desenvolvimento de Aplicações | Power Platform, Web e Dados |
+
+</details>
+
+---
+
 ## 🔥 Projetos em Destaque
 
 ### 🎓 Gestão de Alunos
@@ -48,6 +67,20 @@ Aplicação desenvolvida em **Power Apps** para gerenciamento de processos inter
 
 ---
 
+## ⚙️ Como eu automatizo um processo
+
+```mermaid
+flowchart LR
+    A[📝 Solicitação no Power Apps] --> B[(SharePoint)]
+    B --> C{Power Automate:<br>precisa de aprovação?}
+    C -- Sim --> D[📧 Aprovador]
+    C -- Não --> E[✅ Concluído]
+    D --> E
+    E --> F[📊 Power BI]
+```
+
+---
+
 ## 🗄️ Banco de Dados
 
 Estou em constante evolução na área de **Banco de Dados**, com foco em:
@@ -60,6 +93,16 @@ Estou em constante evolução na área de **Banco de Dados**, com foco em:
 
 **Principais tecnologias:**
 `SQL` • `SQLite` • `MySQL` • `Modelagem de Dados` • `Pandas`
+
+---
+
+## 🧠 Desafio SQL
+
+Qual cláusula filtra resultados **depois** do `GROUP BY`?
+
+<details><summary>A) WHERE</summary><br>❌ Quase! O WHERE filtra as linhas antes do agrupamento.</details>
+<details><summary>B) HAVING</summary><br>✅ Acertou! O HAVING filtra os grupos.</details>
+<details><summary>C) ORDER BY</summary><br>❌ O ORDER BY apenas ordena o resultado.</details>
 
 ---
 
@@ -94,6 +137,18 @@ Estou em constante evolução na área de **Banco de Dados**, com foco em:
 
 ---
 
+## 📉 Atividade
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VictorGang8&theme=tokyo-night&hide_border=true"/>
+
+## 🐍 A cobrinha comendo minhas contribuições
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/VictorGang8/VictorGang8/output/github-contribution-grid-snake-dark.svg"/>
+</p>
+
+---
+
 ## 💼 Experiência
 
 **Estagiário de Desenvolvimento de Aplicações**  
@@ -116,10 +171,10 @@ Estou em constante evolução na área de **Banco de Dados**, com foco em:
 
 ## 🎯 Principais Competências
 
-✔ Power Apps ✔ Power Automate ✔ Power BI ✔ Power Pages  
-✔ SharePoint ✔ HTML ✔ CSS ✔ JavaScript  
-✔ Python ✔ **SQL** ✔ **Banco de Dados** ✔ Pandas  
-✔ Modelagem de Dados ✔ Git & GitHub ✔ Documentação Técnica
+✔ Power Apps ✔ Power Automate ✔ Power BI ✔ Power Pages  
+✔ SharePoint ✔ HTML ✔ CSS ✔ JavaScript  
+✔ Python ✔ **SQL** ✔ **Banco de Dados** ✔ Pandas  
+✔ Modelagem de Dados ✔ Git & GitHub ✔ Documentação Técnica
 
 ---
 
@@ -131,6 +186,17 @@ Estou em constante evolução na área de **Banco de Dados**, com foco em:
 🗄️ Evolução contínua em Banco de Dados e SQL  
 💡 Foco em experiência do usuário e eficiência  
 📄 Documentação técnica e levantamento de requisitos
+
+---
+
+## 💬 Interaja comigo
+
+[![Pergunte-me algo](https://img.shields.io/badge/❓_Pergunte--me_algo-0066FF?style=for-the-badge)](https://github.com/VictorGang8/VictorGang8/issues/new?title=Pergunta:+)
+[![Deixe um recado](https://img.shields.io/badge/✍️_Deixe_um_recado-00C6FF?style=for-the-badge)](https://github.com/VictorGang8/VictorGang8/issues/new?title=Recado:+)
+
+<p align="center">
+  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight"/>
+</p>
 
 ---
 
